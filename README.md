@@ -8,7 +8,7 @@ I am passionate about identifying real-world societal and business challenges an
 
 My core technical interests include backend engineering, software architecture, database engineering, business process automation and SaaS development.
 
-##  Academic Distinctions
+##  Academic Recognitions
 
 - First Class Honours — 4.89/5.00 CGPA
 - Best Graduating Student — Software Engineering
